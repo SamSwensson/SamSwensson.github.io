@@ -10,25 +10,24 @@ St. Paul, Minnesota
 
 ## About Me
 
-I am Sam Swensson, a Computer Science and Data Science student at the University of St. Thomas, graduating in May 2027. I enjoy solving problems through programming, exploring data, and developing software that makes information easier to understand and use.
+Hi, I'm Sam Swensson! I'm a Computer Science and Data Science student at the University of St. Thomas, graduating in May 2027. I enjoy problem-solving, learning new technologies, and finding ways to use programming and data to answer questions and make things work better.
 
-My experience combines software development, mathematical research, data analysis, and communication. Through projects in Java, Python, and web development, I have developed skills in designing, implementing, and debugging software. My research experience has strengthened my ability to analyze data and communicate technical findings, while tutoring and grading have helped me explain programming concepts and approach problems from different perspectives.
+This past summer, I started an internship as a Data Analyst at UnitedHealthcare, and I have continued working part-time throughout the school year. I work with SQL in Snowflake, KNIME, and Power BI to analyze data and support reporting. Through this experience, I've been able to apply what I've learned in my classes to real-world projects and gain a better understanding of how data is used in a professional setting.
 
-Outside the classroom, my experience as a Starbucks shift lead taught me how to coordinate teams, train new employees, and communicate effectively in a fast-paced environment. I bring together technical problem-solving, analytical thinking, and interpersonal skills to approach challenges from multiple perspectives.
+I also work as a Data Science and Computer Science tutor at the University of St. Thomas, where I help students with introductory programming, statistics, and problem-solving classes. Tutoring has helped me become a better communicator and has taught me how to approach problems in different ways.
 
-I am interested in continuing to develop my skills in software engineering, data science, and applications of technology that help people and communities.
-
+Between my internship, tutoring, and academic projects, I've gained experience working with data, developing software, and collaborating with others. I'm always looking for opportunities to learn something new, improve my skills, and take on challenges that help me grow as a student and future professional.
 ## Skills
 
 ### Technical Skills
 
 - **Programming Languages:** Java, Python, R, C++
-- **Web Development:** JavaScript, React, HTML, CSS, Flask [verify technologies used]
+- **Web Development:** JavaScript, React, HTML, CSS, Flask 
 - **Database Technologies:** SQL, PostgreSQL
 - **Data Analysis:** RStudio, SPSS, JMP, Minitab
-- **Data Visualization:** Tableau, R
+- **Data Visualization:** Power BI, Tableau, R
 - **Development Tools:** Git, GitLab, GitHub, IntelliJ IDEA, VS Code, Eclipse
-- **Other:** Java Swing, Microsoft Office
+- **Other:** Microsoft Office
 
 ### Professional Competencies
 
@@ -51,22 +50,21 @@ I am interested in continuing to develop my skills in software engineering, data
 
 **Description**
 
-As part of a team, I contributed to the development of a website for GreenStep Cities, designed to help GreenStep workers, Minnesota communities, and the general public explore sustainability actions and community progress.
+For my Computer Science capstone project, I worked on a team to create website for Green Step Cities, a Minnesota government organization focused on sustainability. The website was designed to help GreenStep workers, Minnesota communities, and the general public explore sustainability actions and community progress.
 
-The project involved developing a landing page, a community search page, and individual community pages. I worked on the React-based interface and ArcGIS map integration, helping users explore communities through an interactive map and filterable community data.
+The project involved developing a landing page, a community search page, and individual community pages. I worked on the React-based interface and ArcGIS map integration, helping users explore communities through an interactive map and filterable community data. My contributions to this project included designing the main website layout in Figma and helping turn those designs into a working website. I also created an interactive Gold Leaf tree visualization that shows the actions each community has completed, which gives community members and visitors a way to visually track their community's progress in the Gold Leaf Challenge.
 
-My contributions included implementing community selection and preview functionality, developing map and filtering behavior, and improving accessibility for users navigating the interface with assistive technology.
-
-This project combined **software development, data visualization, accessibility, and teamwork** to create an interactive tool for exploring sustainability information.
+This project allowed me to combine **UI/UX design, web development, and accessibility** to create a website that makes sustainability information easier to explore and more visually engaging for all site users.
 
 **Personal Contributions**
-- Developed and refined React components for the community interface.
-- Worked with the ArcGIS JavaScript SDK to display an interactive community map.
-- Implemented community selection and preview behavior.
-- Worked on filtering and displaying community information.
-- Improved accessibility through labels, descriptions, and screen-reader considerations.
-
-**Keywords:** React, JavaScript, ArcGIS, web development, accessibility, data visualization, teamwork, user interface design.
+- Designed the main website layout and overall user interface in Figma.
+- Helped build the website using React and JavaScript.
+- Integrated the ArcGIS JavaScript SDK to create an interactive community map.
+- Created an interactive Gold Leaf tree that displays completed community actions and allows users to explore community progress.
+- Connected community data to the website's visualizations.
+- Worked on accessibility improvements to make the website easier to navigate, including for users relying on screen readers.
+- 
+**Keywords:** React, JavaScript, ArcGIS, web development, accessibility, teamwork, user interface design.
 
 **Figure**
 
