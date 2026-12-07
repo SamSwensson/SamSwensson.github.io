@@ -48,6 +48,10 @@ Between my internship, tutoring, and academic projects, I've gained experience w
 
 [GitHub Repository](ADD_REPOSITORY_LINK)
 
+![GreenStep Cities website screenshot](GoldLeafLandingPage.png)
+
+*Figure 1. Screenshot of the GreenStep Cities community website.*
+
 **Description**
 
 For my Computer Science capstone project, I worked on a team to create website for Green Step Cities, a Minnesota government organization focused on sustainability. The website was designed to help GreenStep workers, Minnesota communities, and the general public explore sustainability actions and community progress.
@@ -66,56 +70,9 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 - 
 **Keywords:** React, JavaScript, ArcGIS, web development, accessibility, teamwork, user interface design.
 
-**Figure**
-
-![GreenStep Cities website screenshot](GoldLeafLandingPage.png)
-
-*Figure 1. Screenshot of the GreenStep Cities community website.*
-
 ---
 
-### 2. Sam's Virtual Vending Machine
-
-**Personal Project | December 2024 – January 2025**
-
-**Description**
-
-I designed and implemented a virtual vending machine application in Java using Java Swing. The application allowed users to interact with a graphical interface to select products, simulate payment, and complete transactions.
-
-I wrote more than 1,000 lines of Java code across 10 classes. The project required organizing the application into multiple components and integrating layouts, images, and frames into a cohesive user experience.
-
-This project strengthened my understanding of **object-oriented programming, graphical user interfaces, class organization, and software design**.
-
-**Keywords:** Java, Java Swing, object-oriented programming, GUI development, software design, personal project.
-
-**Figure**
-
-![Virtual vending machine application](images/vending-machine.png)
-
-*Figure 2. Screenshot of the virtual vending machine application.*
-
----
-
-### 3. Wordle Replica
-
-**Object-Oriented Design and Programming Final Project | November – December 2024**
-
-**Description**
-
-For my Object-Oriented Design and Programming course, I developed a Wordle-inspired word-guessing game. The application included word validation, color-coded feedback, keyboard input, and an interactive game interface.
-
-I wrote more than 600 lines of Java code across five classes. I also implemented file management for word lists and logic to evaluate user guesses.
-
-This project helped me apply **object-oriented design, input validation, file handling, and debugging** to a complete interactive application.
-
-**Keywords:** Java, object-oriented design, game development, file handling, input validation, debugging.
-
-**Figure**
-
-![Wordle replica application](images/wordle-replica.png)
-
-*Figure 3. Screenshot of my Wordle replica.*
-
+### 3. Nourish DB? 
 ---
 
 ### 4. Research on Randomness and Game Likeability
