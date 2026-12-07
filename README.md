@@ -141,27 +141,6 @@ This role has strengthened my understanding of **code quality, software testing,
 *Figure 6. Example of a programming test case or grading workflow.*
 
 ---
-
-### 7. Starbucks Barista Shift Lead
-
-**Starbucks at Hy-Vee | April 2021 – September 2025**
-
-**Description**
-
-As a Barista Shift Lead, I helped manage daily store operations while balancing customer service, team coordination, and inventory responsibilities.
-
-I led shifts as both a supervisor and an active barista, helping maintain efficient operations at a high-volume Starbucks location. I also trained approximately six new baristas per year on store policies, procedures, and customer service expectations.
-
-This experience helped me develop **leadership, communication, training, teamwork, and time-management** skills that complement my technical background.
-
-**Keywords:** leadership, communication, training, teamwork, customer service, organization.
-
-**Figure**
-
-![Starbucks shift leadership or team training](images/shift-leadership.png)
-
-*Figure 7. Image representing team leadership and employee training.*
-
 ## Failure and Learning
 
 ### Learning from a Programming Challenge
