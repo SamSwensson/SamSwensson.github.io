@@ -68,7 +68,7 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 
 **Figure**
 
-![GreenStep Cities website screenshot](images/greenstep-website.png)
+![GreenStep Cities website screenshot](GoldLeafLandingPage.png)
 
 *Figure 1. Screenshot of the GreenStep Cities community website.*
 
