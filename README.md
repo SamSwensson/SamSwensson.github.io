@@ -67,8 +67,6 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 - Created an interactive Gold Leaf tree that displays completed community actions and allows users to explore community progress.
 - Connected community data to the website's visualizations.
 - Worked on accessibility improvements to make the website easier to navigate, including for users relying on screen readers.
-- 
-**Keywords:** React, JavaScript, ArcGIS, web development, accessibility, teamwork, user interface design.
 
 ---
 
@@ -94,8 +92,6 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 **Result:** I presented the research at the Center for Applied Mathematics Symposium. The research was also cited as a case study in the forthcoming book *The World of Uncertainty: Randomness in Games and Divination*.
 
 This experience strengthened my ability to apply **data analysis, statistical reasoning, research methods, and technical communication** to an interdisciplinary problem.
-
-**Keywords:** R, RStudio, data analysis, mathematical research, statistics, data visualization, presentation skills.
 ---
 
 ### 5. Computer Science Tutor
@@ -109,8 +105,6 @@ As a Computer Science Tutor, I help students strengthen their programming and da
 I guide students through programming assignments, explain problem-solving strategies, and help them identify and debug errors in their code. I also communicate with faculty members to identify gaps in student understanding.
 
 This experience has helped me develop **technical communication, mentoring, debugging, and collaborative problem-solving** skills. Explaining programming concepts to others has also strengthened my own understanding of the material.
-
-**Keywords:** Python, R, SPSS, JMP, tutoring, debugging, communication, mentoring.
 
 **Figure**
 
@@ -161,7 +155,7 @@ This experience taught me that successful software development requires more tha
 
 My resume summarizes my education, technical skills, research experience, programming projects, and professional experience.
 
-[View My Resume (PDF)](ADD_RESUME_PDF_LINK)
+[View My Resume (PDF)](ResumeDec2026.pdf)
 
 [View My Resume (Markdown)](resume.md)
 
