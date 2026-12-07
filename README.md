@@ -79,7 +79,11 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 
 **Center for Applied Mathematics Research Assistant | June – October 2025**
 
-**Description — SOAR**
+![Final presentation poster](CAMResearchPoster.png)
+
+*Figure 4. Final presentation poster.*
+
+**Description**
 
 **Situation:** I worked with the Center for Applied Mathematics at the University of St. Thomas on research investigating how randomness in board games influences participants' ratings of game likeability.
 
@@ -92,13 +96,6 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 This experience strengthened my ability to apply **data analysis, statistical reasoning, research methods, and technical communication** to an interdisciplinary problem.
 
 **Keywords:** R, RStudio, data analysis, mathematical research, statistics, data visualization, presentation skills.
-
-**Figure**
-
-![Research presentation or data visualization](images/research-presentation.png)
-
-*Figure 4. Data visualization or presentation slide from my research.*
-
 ---
 
 ### 5. Computer Science Tutor
