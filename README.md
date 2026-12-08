@@ -68,10 +68,36 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 - Connected community data to the website's visualizations.
 - Worked on accessibility improvements to make the website easier to navigate, including for users relying on screen readers.
 
+ ** Keywords** 
 ---
 
 ### 3. Nourish DB? 
 ---
+
+### Data Analysis of Wildfire Effects on Insect Morphology
+
+**DASC 360: Multivariate Data Analysis | University of St. Thomas**
+
+**Description**
+
+**Situation:** For my Multivariate Data Analysis course, I worked with a team to investigate how wildfires and environmental conditions relate to the morphological variation of Madeiran Green Bush-Crickets. We used a dataset containing 86 observations from different regions of Madeira.
+
+**Obstacle:** We needed to understand the relationships between several environmental and morphological variables while accounting for outliers and the complexity of the data.
+
+**Action:** I worked with my team to clean and organize the dataset and perform exploratory data analysis in R. We created summary statistics and visualizations, examined correlations between variables, and used Mahalanobis distance to identify potential outliers. We also used principal component analysis and developed a Structural Equation Model (SEM) to explore relationships between environmental factors, body dimensions, and developmental measurements.
+
+**Result:** Our analysis identified several statistically significant relationships, including relationships between body dimensions and asymmetry. However, the model had a poor fit, so we recognized that the results could not support definite conclusions. This project helped me understand the importance of evaluating statistical models carefully rather than relying only on significant results.
+
+Through this project, I gained experience with **R programming, exploratory data analysis, multivariate statistics, statistical modeling, and interpreting research findings**.
+
+**Keywords:** R, RStudio, data science, exploratory data analysis, multivariate statistics, principal component analysis, Structural Equation Modeling, data visualization, statistical interpretation.
+
+**Figure**
+
+![Correlation matrix from insect morphology analysis](images/cricket-correlation-matrix.png)
+
+*Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
+
 
 ### 4. Research on Randomness and Game Likeability
 
@@ -90,8 +116,6 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 **Action:** I worked with the survey data, organized the information, and created data visualizations using RStudio. I also prepared a 20-minute PowerPoint presentation explaining the research and its findings.
 
 **Result:** I presented the research at the Center for Applied Mathematics Symposium. The research was also cited as a case study in the forthcoming book *The World of Uncertainty: Randomness in Games and Divination*.
-
-This experience strengthened my ability to apply **data analysis, statistical reasoning, research methods, and technical communication** to an interdisciplinary problem.
 ---
 
 ### 5. Computer Science Tutor
@@ -153,7 +177,7 @@ This experience taught me that successful software development requires more tha
 
 ## Resume
 
-My resume summarizes my education, technical skills, research experience, programming projects, and professional experience.
+Check out my resume!
 
 [View My Resume (PDF)](ResumeDec2026.pdf)
 
