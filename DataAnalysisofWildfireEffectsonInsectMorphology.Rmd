@@ -1,0 +1,450 @@
+---
+title: "Data Analysis of Wildfire Effects on Insect Morphology"
+author: "Meghan Kottke, Sam Swensson, Anna Mary Southern, Dao Deyton"
+date: "`r Sys.Date()`"
+output:
+  pdf_document:
+    toc: true
+  html_document:
+    theme: flatly
+    toc: true
+    number_sections: false
+    toc_float:
+      collapsed: false
+      smooth_scroll: false
+subtitle: 'DASC 360: Multivariate Data Analysis'
+mainfont: TimesNewRoman
+sansfont: TimesNewRoman
+monofont: TimesNewRoman
+editor_options:
+  markdown:
+    wrap: 72
+---
+
+# Abstract 
+
+## Introduction
+
+As climate change and natural disasters increase, vulnerable species are undergoing long-term negative effects, making knowledge about the effects of habitat loss increasingly important. This research examines which variables had the biggest impact on the morphological variation of insect populations shrinking because of habitat loss.
+
+## Methods
+
+The original data consisted of 86 observations on Madeiran Green Bush-Crickets from regions across the Island of Madeira. The predictor variables pronotum length, pronotum width, wing length, wing width, burn status, altitude, and population were chosen as indicators of a cricket's genetic structure. The factor “body part dimensions” was created from pronotum length, pronotum width, and wing width. The response variables body length, body weight, asymmetry, and femur length were chosen as indicators of body development and biological stress. The factor “body measurements” was created from body length, body weight, and femur length. A Structural Equation Model was used to examine relationships between the environmental and morphological predictors and developmental response variables. 
+
+## Results
+
+The dimensions “body part dimensions” and wing length were the most significant predictors of asymmetry, and “body part dimensions” was the most significant predictor of body measurements. Although statistically significant, the effect sizes should be interpreted cautiously as the model fit was weak. The chi-squared test indicated that the reconstructed covariance matrix differed from the original (p<0.000). The fit indices showed the model was a poor fit for the data (NFI = 0.808, RMSEA = 0.17, and PGFI = 0.41). 
+
+## Conclusion
+
+Despite the significant predictors, the poor model fit means no definite conclusions can be drawn. The model's statistical significance was possibly affected by the small sample size (86) since SEMs generally require larger samples for accurate parameter estimates. These findings expand the understanding of how environmental disasters affect insect morphology and may contribute to future global biodiversity conservation strategies. 
+
+#### Load Relevant R Libraries
+
+```{r warning=FALSE, message=FALSE}
+library(rmarkdown); library(knitr); library(moments); 
+library(scatterplot3d); library(corrplot); library(pso)
+library(psych); library(GPArotation); library(lavaan); library(dplyr)
+```
+
+# DAT (Day 1)
+
+## Data Description
+
+**Link**: <https://datadryad.org/dataset/doi:10.5061/dryad.sj3tx96f2>
+
+This data is on the effect of wildfires on bug life in the Mediterranean
+and Atlantic Islands. Specifically, this data tracked the genetic
+structure and morphological variation of the Madeiran Green Bush
+Cricket.
+
+#### Question: How do wildfires affect the genetic structure and morphological variation of insect populations?
+
+1.  **n**: 86 cases
+
+2.  **Unusable Variables (for our purposes)**:
+
+    1.  ID: Individual specimen identification number
+    2.  GPS, X, Y: Geographical coordinates
+
+3.  **Predictor Variables**:
+
+    *These variables represent habitat conditions and structural body
+    traits, which can influence body development.*
+
+    -   **Morphological predictors (Structural body traits)**:
+
+        1.  **Pronotum Length**: A morphometric measurement representing
+            the length of the dorsal plate of the prothorax (mm).
+        2.  **Pronotum Width**: A morphometric measurement representing
+            the maximum lateral measurement of the pronotum in dorsal
+            view. Key trait often used as a substitute for body size
+            (mm).
+        3.  **Wing Length**: A measurement of the length of each
+            individual's wings (mm).
+        4.  **Wing Width**: A measurement of the width of each
+            individual's wings (mm).
+
+    -   **Environmental Predictors**:
+
+        *Side note: For some species, environmental density can
+        influence the pronotum length, with higher densities sometimes
+        leading to larger, more robust, or different-shaped pronota.*
+
+        1.  **Burn Status**: A binary variable that describes if a
+            cricket was found in a burned area.
+        2.  **Altitude**: The altitude variation of the sampled areas
+            (m).
+        3.  **Population**: A sampling area.
+            -   For our purposes, the areas have been encoded as such:
+
+                Machico and Santana = 1
+
+                Paul da Serra = 2
+
+                Ribeira Da Vaca and Amparo = 3
+
+                Seixal and Fanal = 4
+
+                Serra De Agua & Vagum = 5
+
+4.  **Response Variables**
+
+    *These variables represent outcomes of growth, development, or
+    biological stress that may be influenced by the predictors.*
+
+    1.  **Body Length**: The mean of the variables *Body_length_first*
+        and *Body_length_second*. Represents the overall size of the
+        cricket (mm).
+
+    2.  **Body Weight**: The mean of the variables *Body_weight_first*
+        and *Body_weight_second*. Represents the overall mass of the
+        cricket (g).
+
+    3.  **Asymmetry**: The difference between left and right body parts.
+
+    4.  **Femur Length**: Femur (limb) length (mm).
+
+## Importing Data
+
+```{r}
+#setwd("C:\\Users\\sammy\\Downloads")
+data <- read.csv("Data_2021_Insects_And_WildFire.csv")
+head(data)
+```
+
+## Data Wrangling
+
+```{r}
+
+#Filtering out unneeded variables
+smalldata <- data %>% select(-c(GPS, ID, Wing_left, Wing_right, Body_length_first, Body_length_second, Weight_second.g., Weight_first.g., Y, X))
+
+#Converting necessary variables to proper format
+
+#1. Burn_Status to binary
+smalldata$Burn_Status <- ifelse(smalldata$Burn_Status == "Burnt", 1, 0)
+
+#2. Population to numerical 
+smalldata$Population <- ifelse(smalldata$Population == "Machico and Santana",1,ifelse(smalldata$Population == "Paul_da_Serra",2, ifelse(smalldata$Population == "Ribeira Da Vaca and Amparo",3, ifelse(smalldata$Population == "Seixal and Fanal",4,5))))
+smalldata[,6] <- factor(smalldata[,6])
+
+#Creating matrix from new data frame (smalldata)
+crickets <- data.matrix(smalldata)
+```
+
+# EDA (Day 2)
+
+## Summary Statistics and Plots
+
+```{r}
+describe(crickets)
+```
+
+### Dot Plots
+
+```{r}
+par(mfrow=c(3,2))
+
+stripchart(smalldata$Pronotum_length, method="stack", main="Pronotum Length")
+stripchart(smalldata$Pronotum_Width, method="stack", main="Pronotum Width")
+stripchart(smalldata$Femur_length, method="stack", main="Femur Length")
+stripchart(smalldata$Wing_width, method="stack", main="Wing Width")
+stripchart(smalldata$Wing_length, method="stack", main="Wing Length")
+stripchart(smalldata$Altitude, method="stack", main="Altitude")
+stripchart(smalldata$Body_length, method="stack", main="Body Length")
+stripchart(smalldata$Body_weight, method="stack", main="Body Weight")
+stripchart(smalldata$Asymmetry, method="stack", main="Asymmetry")
+stripchart(smalldata$Burn_Status, method="stack", main="Burn Status")
+```
+
+#### Reflection:
+
+For the majority of variables, there's relatively low deviation, except
+for Altitude and Body Length. Because most of our variables are
+morphological, this suggests that there's not much variation in the
+structural body traits of different individual crickets. Looking at the
+skewness scores and dotplots, we noticed that Asymmetry has a really
+strong right skew- visually, it looks like there's one outlier that is
+very distinct from the rest of the observations. Body Length and
+Altitude are also noticeably skewed. Both variables may have higher
+standard deviations due to the outliers seen on the plot.
+
+## Covariance/Correlation
+
+### Covariance and Correlation Matrices
+
+```{r}
+cov_matrix <- cov(crickets)
+cor_matrix <- cor(crickets)
+
+cov_matrix
+cor_matrix
+```
+
+### Scatterplot and Correlation Plot Visualizations
+
+```{r}
+cor_crickets <- cor(crickets)
+corrplot(cor_crickets, method = "square")
+
+pairs(crickets, pch = 16, lower.panel = NULL)
+```
+
+#### Reflection:
+
+Looking at the correlation between variables, most relationships are not
+surprising; even before finding the correlation, it's easy to guess that
+variables such body weight and body length would be strongly correlated.
+Similarily, pronotum length and width, femur length and body length, and
+pronotum length and body length are sensibly related. However, one
+correlation we weren't expecting to be so strong was the moderate
+negative correlation between burn status and wing length.
+
+## Two-Dimensional Outliers
+
+### Finding Two-Dimensional Outliers Using the Mahalanobis Distance
+
+```{r}
+#Determining chi-square
+qchisq(p = 1 - 0.01, df = 2)
+
+#setup for mahalanobis function
+center_vec <- colMeans(crickets)
+cov_matrix <- cov(crickets)
+
+m <- mahalanobis(
+  x = crickets,
+  center = center_vec,
+  cov = cov_matrix
+)
+
+#creating a list of outliers and identifying their rows
+outliers <- m > qchisq(p = 1 - 0.01, df = 2)
+outlier_rows <- which(outliers)
+outlier_rows
+```
+
+### Removing Outliers from the Dataset
+
+```{r}
+no_outliers_data <- smalldata %>% slice(-outlier_rows)
+no_outliers_crickets <- data.matrix(no_outliers_data)
+
+cor(no_outliers_crickets)
+```
+
+### Correlation Plot and Scatterplot Without Outliers
+
+```{r}
+cor_out_crickets <- cor(no_outliers_crickets)
+corrplot(cor_out_crickets, method = "square")
+
+pairs(no_outliers_crickets, pch = 16, lower.panel = NULL)
+```
+
+#### Reflection:
+
+Removing outliers increased the correlation strength between Burn Status
+and the majority of variables (excluding Population and Wing Length).
+Visually, the variable with the greatest change was Wing Length; the
+correlation strength decreased between Wing Length and all other
+variables. Especially, with femur length which decreased from 0.456 to
+0.129. This indicates that the outliers were affecting the
+relationships. Looking at our earlier dot plot and skewness score for
+Wing Length, this makes sense. Lastly the relationship between burn
+status and wing width and burn status and pronotum width remain negative
+suggesting that burned areas may be associated with smaller
+morphological measurements, but the change was not dramatic. Overall the
+correlation matrix relationships did not dramatically change too much,
+indicating that outliers were not the sole drivers of our observations.
+
+# ETA (Day 3)
+
+# Eigenvalues for Predictors and Responses
+
+```{r}
+predictors <- no_outliers_crickets[, c("Pronotum_length","Pronotum_Width","Wing_width","Wing_length","Population","Altitude","Burn_Status" )]
+responses <- no_outliers_crickets[, c("Body_length","Body_weight","Asymmetry","Femur_length")]
+
+eig_pred <- eigen(cor(predictors))$values
+eig_resp <- eigen(cor(responses))$values
+```
+
+### Criterion for Intrinsic Dimensionality
+
+```{r}
+#Full dataset- check with Prof Jasper if needed
+eig_cricket <- eigen(cor_out_crickets)$values
+eig_cricket
+
+#Joliffe's Criterion
+sum(eig_cricket > 0.7)
+#Kaiser's Criterion
+sum(eig_cricket > 1) 
+#Scree Plot 
+plot(eig_cricket, type = "b")
+#Point of inflection- fill in
+```
+
+```{r}
+#Predictors
+
+#Joliffe's Criterion
+sum(eig_pred > 0.7)
+#Kaiser's Criterion
+sum(eig_pred > 1) 
+#Scree Plot 
+plot(eig_pred, type = "b")
+#Point of inflection- fill in
+
+```
+
+```{r}
+#Responses 
+
+#Joliffe's Criterion
+sum(eig_resp > 0.7)
+#Kaiser's Criterion
+sum(eig_resp > 1) 
+#Scree Plot 
+plot(eig_resp, type = "b")
+#Point of inflection- fill in
+
+```
+
+## Optimal Loading Matrices for Predictor Variables
+
+```{r}
+#orthogonal rotation 
+orth_pred <- pca(r=cor(predictors), nfactors = 3, rotate = "varimax")$loadings[]
+#2 complex dimensions- wing length and burn status
+corrplot(orth_pred)
+
+#oblique rotation 
+obl_pred <- pca(r=cor(predictors), nfactors = 3, rotate = "oblimin")$loadings[]
+#still 2 complex dimensions (same as orth), but dimensions are slightly purer 
+corrplot(obl_pred)
+```
+
+## Optimal Loading Matrices for Response Variables
+
+```{r}
+#orthogonal rotation 
+orth_resp <- pca(r=cor(responses), nfactors = 2, rotate = "varimax")$loadings[]
+#all pure! 
+corrplot(orth_resp)
+
+#oblique rotation 
+obl_resp <- pca(r=cor(responses), nfactors = 2, rotate = "oblimin")$loadings[]
+obl_resp
+#also all pure
+corrplot(obl_resp)
+```
+
+## Variance for Predictors and Responses
+
+```{r}
+pca(r=cor(predictors), nfactors = 3, rotate = "oblimin")
+#Over 30% data loss threshold- cumulvar = 0.77
+
+pca(r=cor(responses), nfactors = 2, rotate = "varimax")
+#Over 30% data loss threshold- cumulvar = 0.84
+```
+
+## Covariance for Responses (Reconstructed Correlation Matrix)
+
+```{r}
+#reconstructed correlation matrix
+R_hat <- orth_resp %*% t(orth_resp)
+
+corrplot(R_hat)
+
+#residual correlation matrix
+R_adj <- cor(responses)
+diag(R_adj) <- rowSums(orth_resp^2)
+R_res <- R_adj - R_hat
+round(R_res, 2)
+
+#2 values not within 0.10 threshold (not too concerning)
+```
+
+
+## Covariance for Predictors (Reconstructed Correlation Matrix)
+```{r}
+#reconstructed correlation matrix
+R_hat2 <- orth_pred %*% t(orth_pred)
+
+corrplot(R_hat2)
+
+#residual correlation matrix
+R_adj2 <- cor(predictors)
+diag(R_adj2) <- rowSums(orth_pred^2)
+R_res2 <- R_adj2 - R_hat2
+round(R_res2, 2)
+
+
+```
+
+```{r}
+cov_matrix
+```
+
+
+# SEM (Day 4)
+
+```{r}
+EQN <- '
+# Measurement Model (Factor Definition)
+Body_part_dimensions =~ Pronotum_Width + Pronotum_length + Wing_width
+Body_measurements =~ Body_length + Body_weight + Femur_length
+Env_fac =~ Altitude
+TC3 =~ Population
+
+
+# Measurement Model (Covariance Specifications)
+Env_fac ~~  Burn_Status
+Body_part_dimensions ~~ Burn_Status
+Body_part_dimensions ~~ Wing_length 
+TC3 ~~ Wing_length
+
+
+# Structural Model
+Asymmetry ~ Body_part_dimensions + Wing_length + Env_fac + TC3 
+Body_measurements ~ Body_part_dimensions + Wing_length + Env_fac + TC3
+'
+MOD <- sem(model = EQN, sample.cov = (cov(scale(crickets))), sample.nobs = 86)
+MOD
+```
+
+```{r}
+fitMeasures(MOD)
+```
+```{r}
+sd(smalldata$Pronotum_length)
+```
+
+```{r}
+parameterEstimates(MOD)[1:20, ]
+```
+
