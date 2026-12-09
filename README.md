@@ -71,9 +71,6 @@ This project allowed me to combine **UI/UX design, web development, and accessib
  ** Keywords** 
 ---
 
-### 3. Nourish DB? 
----
-
 ### Data Analysis of Wildfire Effects on Insect Morphology
 
 **DASC 360: Multivariate Data Analysis | University of St. Thomas**
@@ -118,47 +115,6 @@ Through this project, I gained experience with **R programming, exploratory data
 **Result:** I presented the research at the Center for Applied Mathematics Symposium. The research was also cited as a case study in the forthcoming book *The World of Uncertainty: Randomness in Games and Divination*.
 ---
 
-### 5. Computer Science Tutor
-
-**University of St. Thomas | September 2025 – Present**
-
-**Description**
-
-As a Computer Science Tutor, I help students strengthen their programming and data science skills. During a typical shift, I assist approximately four beginner-level students with topics involving Python, RStudio, SPSS, and JMP.
-
-I guide students through programming assignments, explain problem-solving strategies, and help them identify and debug errors in their code. I also communicate with faculty members to identify gaps in student understanding.
-
-This experience has helped me develop **technical communication, mentoring, debugging, and collaborative problem-solving** skills. Explaining programming concepts to others has also strengthened my own understanding of the material.
-
-**Figure**
-
-![Computer science tutoring or academic support](images/cs-tutoring.png)
-
-*Figure 5. Image representing computer science tutoring or academic support.*
-
----
-
-### 6. Object-Oriented Design Student Grader
-
-**University of St. Thomas | September 2025 – Present**
-
-**Description**
-
-As a student grader for Object-Oriented Design and Programming, I evaluate weekly quizzes, journals, and programming assignments using course guidelines and design principles.
-
-I provide feedback on code correctness, programming style, and software design. I have also worked on enhancing an automated grading system for programming labs by creating test cases to evaluate student code.
-
-This role has strengthened my understanding of **code quality, software testing, object-oriented design, and constructive technical feedback**.
-
-**Keywords:** Java, object-oriented design, automated grading, test cases, software testing, code review.
-
-**Figure**
-
-![Programming assignment or testing example](images/student-grading.png)
-
-*Figure 6. Example of a programming test case or grading workflow.*
-
----
 ## Failure and Learning
 
 ### Learning from a Programming Challenge
