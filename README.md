@@ -113,6 +113,7 @@ Through this project, I gained experience with **R programming, exploratory data
 **Action:** I worked with the survey data, organized the information, and created data visualizations using RStudio. I also prepared a 20-minute PowerPoint presentation explaining the research and its findings.
 
 **Result:** I presented the research at the Center for Applied Mathematics Symposium. The research was also cited as a case study in the forthcoming book *The World of Uncertainty: Randomness in Games and Divination*.
+
 ---
 
 ## Failure and Learning
