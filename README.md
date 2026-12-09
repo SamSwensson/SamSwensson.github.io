@@ -71,7 +71,7 @@ This project allowed me to combine **UI/UX design, web development, and accessib
  ** Keywords** 
 ---
 
-### Data Analysis of Wildfire Effects on Insect Morphology
+### 2. Data Analysis of Wildfire Effects on Insect Morphology
 
 **DASC 360: Multivariate Data Analysis | University of St. Thomas**
 
@@ -96,7 +96,7 @@ Through this project, I gained experience with **R programming, exploratory data
 *Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
 
 
-### 4. Research on Randomness and Game Likeability
+### 3. Research on Randomness and Game Likeability
 
 **Center for Applied Mathematics Research Assistant | June – October 2025**
 
@@ -120,7 +120,7 @@ Through this project, I gained experience with **R programming, exploratory data
 
 ### Learning from a Programming Challenge
 
-**[Choose a real project or programming assignment]**
+**HIST 111 Final Project**
 
 **Context:** I was trying to [describe the feature, program, or problem you were working on].
 
