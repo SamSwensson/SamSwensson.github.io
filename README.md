@@ -68,7 +68,7 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 - Connected community data to the website's visualizations.
 - Worked on accessibility improvements to make the website easier to navigate, including for users relying on screen readers.
 
- **Keywords: React, JavaScript, ArcGIS JavaScript SDK, UI/UX design, Figma, web development, data visualization, accessibility, GitHub.
+ **Keywords:** React, JavaScript, ArcGIS JavaScript SDK, UI/UX design, Figma, web development, data visualization, accessibility, GitHub.
 ---
 
 ### 2. Data Analysis of Wildfire Effects on Insect Morphology
