@@ -91,7 +91,7 @@ Through this project, I gained experience with **R programming, exploratory data
 
 **Figure**
 
-![Correlation matrix from insect morphology analysis](images/cricket-correlation-matrix.png)
+![Correlation matrix from insect morphology analysis](cricketCorPlot.png)
 
 *Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
 
