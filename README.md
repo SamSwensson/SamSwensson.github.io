@@ -163,18 +163,13 @@ For my ENG 121 class, I wrote an essay analyzing *Klara and the Sun* and created
 
 ### Learning from a Programming Challenge
 
-**Capstone Final Project**
+**Context:** During my GreenStep Cities capstone project, I was responsible for implementing an interactive map on the website using the ArcGIS JavaScript SDK. I wanted users to be able to explore Minnesota communities and interact with their information.
 
-**Context:** I was trying to implement the map feature in the landing page of the Gold Leaf Challenge website using ArcGIS. 
+**What didn't go as expected:** Integrating ArcGIS into my React application was more difficult than I anticipated. I initially relied on the official documentation, but I struggled to understand how to implement the map within my existing application. This caused me to spend more time troubleshooting than I had planned.
 
-**What did not go as expected:** Imbedding an ArcGIS map was more difficult than I thought it was going to be, and I couldn't figure out how to do it using the ArcGIS documentation. 
+**What I learned:** I learned that sometimes the first resource or approach isn't the best one for solving a problem. After struggling with the documentation, I found a tutorial that helped me understand the integration process and move forward.
 
-**What I learned:** I learned to find alternate ways of solving the problem; I found a tutorial on YouTube that really helped.
-
-**What I do differently now:** I wouldn't do anything different, even though it took me a while to figure out the solution. 
-
-This experience taught me that successful software development requires more than writing code that works. It also requires testing assumptions, recognizing mistakes, and adapting when an approach does not produce the expected result.
-
+**What I do differently now:** I am more willing to explore different resources, compare solutions, and break unfamiliar problems into smaller steps instead of spending too much time stuck on one approach. This experience taught me that being a good programmer also means knowing how to research, adapt, and learn independently.
 ## Resume
 
 Check out my resume!
