@@ -115,14 +115,16 @@ Through this project, I gained experience with **R programming, exploratory data
 
 ---
 
-### 4. Reconstructing the Life of Jairus's Daughter
+### 4. Talitha Koum: Reconstructing the Life of Jairus's Daughter
+
+
 
 **Course:** HIST 111 – History of the Modern World Before 1500  
 **Disciplines:** History, Visual Arts, and Religious Studies
 
 For this project, I worked with another student to explore what life might have been like for Jairus's daughter during the Roman period. My partner wrote a historical story, and I created artwork to go along with it. We focused on how Jewish faith, Roman rule, and cultural traditions may have shaped her life.
 
-I researched topics such as Fayum portraits, Jewish funerary practices, Roman clothing, and everyday life to make my artwork as historically accurate as possible. My planned pieces include a funerary portrait, a landscape of the Sea of Galilee, and a still life of the character's room. I also developed ideas for incorporating historically inspired details, such as mummy-style cloth wrapping and a mosaic frame with Biblical imagery.
+I researched topics such as Fayum portraits, Jewish funerary practices, Roman clothing, and everyday life to make my artwork as historically accurate as possible. I also developed ideas for incorporating historically inspired details, such as mummy-style cloth wrapping and a mosaic frame with Biblical imagery.
 
 I put together a bibliography and research notes to explain the historical influences behind my artistic choices. This project gave me a chance to combine historical research and visual art to bring a story about the ancient world to life.
 
