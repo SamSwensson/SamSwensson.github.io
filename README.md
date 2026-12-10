@@ -75,6 +75,10 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 
 **DASC 360: Multivariate Data Analysis | University of St. Thomas**
 
+![Correlation matrix from insect morphology analysis](cricketCorPlot.png)
+
+*Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
+
 **Description**
 
 **Situation:** For my Multivariate Data Analysis course, I worked with a team to investigate how wildfires and environmental conditions relate to the morphological variation of Madeiran Green Bush-Crickets. We used a dataset containing 86 observations from different regions of Madeira.
@@ -89,11 +93,6 @@ Through this project, I gained experience with **R programming, exploratory data
 
 **Keywords:** R, RStudio, data science, exploratory data analysis, multivariate statistics, principal component analysis, Structural Equation Modeling, data visualization, statistical interpretation.
 
-**Figure**
-
-![Correlation matrix from insect morphology analysis](cricketCorPlot.png)
-
-*Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
 
 
 ### 3. Research on Randomness and Game Likeability
