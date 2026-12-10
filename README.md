@@ -116,19 +116,39 @@ Through this project, I gained experience with **R programming, exploratory data
 
 ---
 
+### 4. Reconstructing the Life of Jairus's Daughter
+
+**Course:** HIST 111 – History of the Modern World Before 1500  
+**Disciplines:** History, Visual Arts, and Religious Studies
+
+For this project, I worked with another student to explore what life might have been like for Jairus's daughter during the Roman period. My partner wrote a historical story, and I created artwork to go along with it. We focused on how Jewish faith, Roman rule, and cultural traditions may have shaped her life.
+
+I researched topics such as Fayum portraits, Jewish funerary practices, Roman clothing, and everyday life to make my artwork as historically accurate as possible. My planned pieces include a funerary portrait, a landscape of the Sea of Galilee, and a still life of the character's room. I also developed ideas for incorporating historically inspired details, such as mummy-style cloth wrapping and a mosaic frame with Biblical imagery.
+
+I put together a bibliography and research notes to explain the historical influences behind my artistic choices. This project gave me a chance to combine historical research and visual art to bring a story about the ancient world to life.
+
+**My Contributions:**
+- Created an illustration to accompany my partner's story.
+- Researched historical art, funerary practices, clothing, and daily life.
+- Planned additional paintings and historically inspired frames.
+- Compiled research notes and a bibliography for the presentation.
+
+**Keywords:** Historical research, illustration, visual storytelling, Roman history, Jewish history, art history, religious studies
+
+
 ## Failure and Learning
 
 ### Learning from a Programming Challenge
 
-**HIST 111 Final Project**
+**Capstone Final Project**
 
-**Context:** I was trying to [describe the feature, program, or problem you were working on].
+**Context:** I was trying to implement the map feature in the landing page of the Gold Leaf Challenge website using ArcGIS. 
 
-**What did not go as expected:** [Explain the specific mistake, bug, failed approach, or difficulty. Describe what happened rather than simply saying the project was challenging.]
+**What did not go as expected:** Imbedding an ArcGIS map was more difficult than I thought it was going to be, and I couldn't figure out how to do it using the ArcGIS documentation. 
 
-**What I learned:** [Explain what the experience taught you about programming, testing, communication, or problem-solving.]
+**What I learned:** I learned to find alternate ways of solving the problem; I found a tutorial on YouTube that really helped.
 
-**What I do differently now:** [Describe the specific change you made to your development process, such as testing smaller components, reading error messages more carefully, asking for feedback earlier, or planning before coding.]
+**What I do differently now:** I wouldn't do anything different, even though it took me a while to figure out the solution. 
 
 This experience taught me that successful software development requires more than writing code that works. It also requires testing assumptions, recognizing mistakes, and adapting when an approach does not produce the expected result.
 
