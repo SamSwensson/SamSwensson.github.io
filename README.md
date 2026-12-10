@@ -144,7 +144,7 @@ I put together a bibliography and research notes to explain the historical influ
 
 **ENG 121
 
-![Klara and The Sun final illustration](IMG_6802.png)
+![Klara and The Sun final illustration](IMG_6802.jpeg)
 [View My Essay (PDF)](ResumeDec2026.pdf)
 
 *Figure 5. Final painting for ENG 121*
