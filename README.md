@@ -161,7 +161,6 @@ Check out my resume!
 
 [View My Resume (PDF)](ResumeDec2026.pdf)
 
-
 ---
 
 ## Contact
