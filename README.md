@@ -138,6 +138,26 @@ I put together a bibliography and research notes to explain the historical influ
 
 **Keywords:** Historical research, illustration, visual storytelling, Roman history, Jewish history, art history, religious studies
 
+---
+
+### 5. Klara and the Sun Literary Analysis 
+
+**ENG 121
+
+![Klara and The Sun final illustration](IMG_6802.png)
+[View My Essay (PDF)](ResumeDec2026.pdf)
+
+*Figure 5. Final painting for ENG 121*
+
+For my ENG 121 class, I wrote an essay analyzing *Klara and the Sun* and created a painting based on the artwork described in the essay. The painting depicts sheep floating, bringing a visual element from my written analysis into a different medium. This project gave me an opportunity to connect literary analysis with visual art and interpret a scene through my own creative perspective.
+
+**My Contributions:**
+- Analyzed the novel and wrote an essay.
+- Created an original painting based on the artwork described in the essay.
+- Used visual art to explore and communicate ideas from literature.
+
+**Keywords:** Literary analysis, visual arts, creative interpretation, painting, interdisciplinary learning
+
 
 ## Failure and Learning
 
