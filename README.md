@@ -161,7 +161,6 @@ Check out my resume!
 
 [View My Resume (PDF)](ResumeDec2026.pdf)
 
-[View My Resume (Markdown)](resume.md)
 
 ---
 
