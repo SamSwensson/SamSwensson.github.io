@@ -117,12 +117,12 @@ Through this project, I gained experience with **R programming, exploratory data
 
 ### 4. Talitha Koum: Reconstructing the Life of Jairus's Daughter
 
+**Course:** HIST 111 – History of the Modern World Before 1500  
+
 ![Final history illustration](HistFinal.png)
 
-*Figure 4. Final presentation poster.*
+*Figure 4. Final history illustration depicting Jairus's daughter.*
 
-**Course:** HIST 111 – History of the Modern World Before 1500  
-**Disciplines:** History, Visual Arts, and Religious Studies
 
 For this project, I worked with another student to explore what life might have been like for Jairus's daughter during the Roman period. My partner wrote a historical story, and I created artwork to go along with it. We focused on how Jewish faith, Roman rule, and cultural traditions may have shaped her life.
 
