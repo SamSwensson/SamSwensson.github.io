@@ -117,7 +117,7 @@ Through this project, I gained experience with **R programming, exploratory data
 
 ### 4. Talitha Koum: Reconstructing the Life of Jairus's Daughter
 
-**Course:** HIST 111 – History of the Modern World Before 1500  
+**HIST 111 – History of the Modern World Before 1500  
 
 ![Final history illustration](HistFinal.png)
 
