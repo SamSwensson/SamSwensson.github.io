@@ -77,7 +77,7 @@ This project allowed me to combine **UI/UX design, web development, and accessib
 
 ![Correlation matrix from insect morphology analysis](cricketCorPlot.png)
 
-*Figure 1. Correlation matrix showing relationships between environmental and morphological variables.*
+*Figure 1. Correlation plot showing relationships between environmental and morphological variables.*
 
 **Description**
 
