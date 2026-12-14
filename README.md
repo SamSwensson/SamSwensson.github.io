@@ -1,6 +1,6 @@
 # Sam Swensson
 
-**Computer Science & Data Science Student | University of St. Thomas**
+Computer Science & Data Science Student | University of St. Thomas
 
 St. Paul, Minnesota
 
