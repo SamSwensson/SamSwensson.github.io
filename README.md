@@ -92,7 +92,7 @@ This project gave me experience combining UI/UX design, web development, and acc
 
 **Action:** I worked with my team to clean and organize the dataset and perform exploratory data analysis using R. We created summary statistics and visualizations, looked at correlations between variables, and used Mahalanobis distance to identify potential outliers. We also used principal component analysis and developed a Structural Equation Model (SEM) to explore relationships between environmental factors, body dimensions, and developmental measurements.
 
-**Result:** Our analysis identified several statistically significant relationships, including relationships between body dimensions and asymmetry. However, our model had a poor fit, so we recognized that we could not use the results to make definite conclusions. This project helped me understand the importance of looking beyond significant results and evaluating whether a statistical model actually supports the conclusions being made.
+**Result:** Our analysis identified several statistically significant relationships, including relationships between body dimensions and asymmetry. However, our model had a poor fit, so we recognized that we could not use the results to make definite conclusions. This project helped me understand the importance of looking beyond significant results and evaluating whether a statistical model actually supports the conclusions being made. 
 
 Through this project, I gained experience with **R programming, exploratory data analysis, multivariate statistics, statistical modeling, and interpreting research findings**.
 
@@ -138,7 +138,7 @@ For this project, I worked with another student to explore what life might have 
 
 I researched topics such as Fayum portraits, Jewish funerary practices, Roman clothing, and everyday life to make my artwork as historically accurate as possible. I also came up with ideas for incorporating historically inspired details, such as mummy-style cloth wrapping and a mosaic frame with Biblical imagery.
 
-I put together research notes and a bibliography to explain the historical influences behind my artwork. This project gave me the opportunity to combine historical research and visual art to help bring a story about the ancient world to life.
+I put together research notes and a bibliography to explain the historical influences behind my artwork. This project gave me the opportunity to combine historical research and visual art. 
 
 **My Contributions:**
 
@@ -163,9 +163,9 @@ I put together research notes and a bibliography to explain the historical influ
 
 **Description**
 
-For my ENG 121 class, I wrote an essay analyzing *Klara and the Sun* and created a painting based on the artwork described in the essay. My painting depicts sheep floating, bringing an idea from my written analysis into a different medium.
+For my ENG 121 class, I wrote an essay analyzing *Klara and the Sun* and created a painting based on the artwork described in the essay. My painting depicts sheep floating, which was part of my written analysis.
 
-This project gave me an opportunity to connect literary analysis with visual art and interpret something I had written about through my own creative perspective. It was also a chance to explore a different way of communicating ideas outside of traditional writing.
+This project gave me an opportunity to connect literary analysis with visual art and interpret something I had written about through a more creative lens. It was also a chance to explore a different way of communicating ideas outside of traditional writing.
 
 **My Contributions:**
 
@@ -183,11 +183,10 @@ This project gave me an opportunity to connect literary analysis with visual art
 
 **Context:** During my GreenStep Cities capstone project, I was responsible for implementing an interactive map using the ArcGIS JavaScript SDK. I wanted users to be able to explore Minnesota communities and interact with their information.
 
-**What Didn't Go as Expected:** Integrating ArcGIS into my React application was more difficult than I expected. I initially relied on the official documentation, but I struggled to understand how to implement the map within my existing application. Because of this, I ended up spending more time troubleshooting than I had originally planned.
+**What Didn't Go as Expected:** Integrating ArcGIS into my React application was more difficult than I expected. At first, I tried using the official documentation, but I had a hard time understanding how to implement the map within my existing application. Because of this, I ended up spending more time troubleshooting than I had planned.
 
-**What I Learned:** I learned that sometimes the first resource or approach isn't the best one for solving a problem. After struggling with the documentation, I searched for other resources and eventually found a YouTube tutorial that helped me understand the integration process and move forward.
-
-**What I Do Differently Now:** I'm now more willing to look at different resources, compare solutions, and break unfamiliar problems into smaller steps instead of spending too much time stuck on one approach. This experience taught me that being a good programmer also means knowing how to research, adapt, and learn independently.
+**What I Learned:** I learned that sometimes the first resource or approach isn't the best one for solving a problem. After struggling with the documentation, I searched for other resources and eventually found a YouTube tutorial that helped me understand the integration process.
+**What I Do Differently Now:** I'm now more willing to look at different resources, compare solutions, and break unfamiliar problems into smaller steps instead of spending too much time stuck on one approach.
 
 ---
 
